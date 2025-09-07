@@ -1,0 +1,1 @@
+enum FavoriteType {  place, trip }

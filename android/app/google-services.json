@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "51767429819",
+    "project_id": "rehla-e8131",
+    "storage_bucket": "rehla-e8131.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:51767429819:android:0293a2809de01045bb379e",
+        "android_client_info": {
+          "package_name": "com.example.travel_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZ9t5dr-koTCrwKRURWl8rv1KC5h_a8TA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
